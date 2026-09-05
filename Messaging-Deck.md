@@ -4,6 +4,15 @@
 smart-card deck. Every report a player can send, and every reply a report can be
 answered with.
 
+**TAC//MSG is a threaded messaging system.** Every report a player sends opens
+a thread with its own id (`T0001`); replies, acknowledgements and the quick
+phrases go under it; the thread carries a state that the cards move
+(`transitionsTo` — open, claimed, closed); and a player can follow or mute one
+thread over the net's own setting. A net is read as one conversation, every
+thread filed to it in order, and the map-side reader opens a thread beside the
+ground it is about. The deck on this page is what starts a thread and what
+answers one.
+
 This was several hundred lines of SQF inside the mod. It is config now, read at
 preInit through `missionConfigFile`, so a new card or an extra line on an
 existing one needs **no mod rebuild**.

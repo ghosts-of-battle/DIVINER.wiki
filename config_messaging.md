@@ -1,11 +1,12 @@
 # config_messaging.hpp
 
-The TAC//MSG smart-card deck: every report a player can send, and every reply a
-report can be answered with.
+The smart-card deck of TAC//MSG, the threaded messaging system: every report a
+player can send — each one opens a thread — and every reply a report can be
+answered with — each one goes under that thread and can move its state.
 
 **Loads:** `#include`d in [description.ext](description-ext).
 **Declares:** `GHOST_Templates`.
-**Read by:** `ghost_messaging_fnc_loadTemplates`.
+**Read by:** `ghostD_messaging_fnc_loadTemplates`.
 
 This was several hundred lines of SQF inside the mod. It is config now, so a new
 card or an extra line needs **no mod rebuild**.
