@@ -177,6 +177,18 @@ fixed after the fact.
 window's, or all time - as text on the clipboard and in the .rpt: per player,
 hours and minutes, joins. The PAC app shows each player their own total.
 
+## What a player sees
+
+The PAC app on the tablet has three tabs. **MY RECORD** is the player's own:
+rank, role, group, status, skills, awards, time on. **ROSTER** is everybody,
+and tapping a name opens that man's record - the same fields, with a way back
+to the list. **OPORD** is the order list and the open order.
+
+**Notes are never on the tablet, on any tab.** The roster the server publishes
+to clients is name, rank, role, group, status, skills, awards and attendance
+and nothing else; notes and saved loadouts stay on the server. A note is
+written by an admin about a player, and it is read on the admin page only.
+
 ## Training and promotion points
 
 **Training** is a dated log on the record: the courses a player has held. On
