@@ -58,6 +58,7 @@ There is a config for it, and changing it needs no mod rebuild.
 | [Messaging Deck](Messaging-Deck) | TAC//MSG, the threaded messaging system — the report cards that open a thread and the replies that answer one |
 | [TAC//PAC personnel](TAC-PAC) | Ranks, roles, skills, awards, attendance, orders, the log - and where it all lives |
 | [Other Systems](Other-Systems) | Logistics, AI skill, tacpad colours, welcome, admins |
+| [Editor and Zeus modules](Editor-and-Zeus-Modules) | Every module the mod adds to Eden and to Zeus, with its attributes |
 
 ## Reference
 
